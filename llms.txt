@@ -1,0 +1,5 @@
+# Alxia
+> Ferramentas educacionais e de documentos digitais.
+- [Playground local](https://alxia.me/#play): resumos extrativos e exercícios com PDFs em português.
+- [Projeto com Gemini](https://github.com/Junio243/estudo-inteligente-ai)
+- [Privacidade](https://alxia.me/#privacidade)

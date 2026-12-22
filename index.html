@@ -1,90 +1,1026 @@
 <!doctype html>
 <html lang="pt-BR">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Alxia — Inteligência artificial e software</title>
-<meta name="description" content="Conheça a Alxia, startup brasileira de inteligência artificial e engenharia de software, e nossos projetos para educação e documentos digitais.">
-<style>
-@font-face{font-family:Manrope;src:url(Manrope.ttf)}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;--green:#70ffcd;--line:#ffffff20}
-body{margin:0;background:#060909;color:#fafafa;font:500 16px Manrope,sans-serif}
-header,main,footer{width:min(86%,1320px);margin:auto}
-header,nav,a,footer,.actions,.label,.controls{display:flex;align-items:center}
-header,footer{justify-content:space-between;height:96px}
-header{position:relative;z-index:2}
-a{color:inherit;text-decoration:none;gap:12px;transition:.25s}
-nav{gap:40px;font-size:14px;color:#b4baba}
-nav a:first-child{color:white;position:relative}
-nav a:first-child:after{content:'';position:absolute;width:5px;height:5px;background:var(--green);border-radius:50%;bottom:-12px;left:45%}
-.logo{font-size:29px;letter-spacing:-1.6px;font-weight:800;gap:9px}
-.btn,button{border:1px solid #ffffff40;border-radius:40px;padding:15px 25px;font-size:15px;font-weight:700;justify-content:center}
-header .btn{padding:12px 21px;font-size:14px}
-b{transform:rotate(-45deg);font:22px/1 Arial;color:var(--green)}
-a:hover,button:hover{color:var(--green);border-color:var(--green)}
-.primary{background:var(--green);color:#071412;border-color:transparent}
-.primary:hover{background:white;color:black}
-.primary b{color:inherit}
-.hero{position:relative;padding:clamp(78px,7.6vw,120px) 0 110px;isolation:isolate}
-body{overflow-x:clip}
-.art{position:absolute;inset:0 -8% 0 -8%;overflow:hidden;z-index:-1;background:radial-gradient(ellipse 37% 60% at 75% 48%,#06302b88,transparent)}
-canvas{position:absolute;width:min(57vw,880px);aspect-ratio:1;top:46%;left:74%;transform:translate(-50%,-50%)}
-.label,.controls{font:12px monospace;text-transform:uppercase;letter-spacing:1.7px;color:var(--green);gap:13px}
-.label:before{content:'';width:30px;height:1px;background:currentColor}
-h1,h2,h3,p{margin:0}
-h1{font-size:clamp(56px,6.05vw,94px);line-height:1.055;letter-spacing:-.063em;margin:28px 0;font-weight:600}
-span{color:var(--green)}
-p{color:#adb7b6;line-height:1.7;font-size:clamp(16px,1.3vw,20px);max-width:48ch}
-.actions{gap:16px;margin-top:36px}
-.controls{position:absolute;bottom:34px;right:0;color:#91a4a0;font-size:10px}
-button{background:transparent;color:white;cursor:pointer;padding:0;width:36px;height:36px;font-size:13px}
-section+section,footer{border-top:1px solid var(--line)}
-section+section{padding:76px 0}
-h2{font-size:clamp(36px,4vw,64px);letter-spacing:-.05em;font-weight:600;margin:16px 0 36px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-article{padding:32px;background:linear-gradient(125deg,#101818,#090e0e);border:1px solid var(--line);border-radius:20px}
-h3{font-size:28px;letter-spacing:-1px;margin:26px 0 12px}
-article p{font-size:16px;margin-bottom:24px}
-article a,#contato a{width:fit-content}
-footer{color:#aab5b3;font-size:14px}
-@media(max-width:850px){
-nav{gap:18px}.hero p{max-width:46%}.btn{padding:13px 17px}
-}
-@media(max-width:720px){
-header{height:78px}nav{display:none}.hero{padding:45px 0 94vw}.hero p{max-width:none}h1{font-size:11vw;margin:21px 0}.label{font-size:10px}.grid{grid-template-columns:1fr}
-.art{background:radial-gradient(ellipse 50% 25% at 50% 76%,#07352e99,transparent)}
-canvas{width:100vw;left:50%;top:auto;bottom:18px;transform:none;translate:-50% 0}
-.actions{gap:9px;margin-top:25px}.btn,header .btn{font-size:13px;padding:12px 14px;gap:7px}
-.controls{bottom:10px}.logo{font-size:24px}section+section{padding:48px 0}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
-<header id="inicio">
-<a class="logo" href="#inicio"><svg width="38" height="36" viewBox="0 0 40 36" fill="#70ffcd"><path d="M0 34 17 2H26L9 34ZM14 34l11-21 11 21H27l-2-5-2.5 5Z"/></svg>Alxia</a>
-<nav><a href="#inicio">Início</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre a Alxia</a></nav>
-<a class="btn" href="#contato">Fale conosco <b>→</b></a>
-</header>
-<main>
-<section class="hero">
-<div class="art"><canvas width="1200" height="1200" aria-hidden="true"></canvas></div>
-<div class="label">Tecnologia & inovação</div>
-<h1>Inteligência<br>artificial com<br><span>impacto real.</span></h1>
-<p>Somos a Alxia, uma startup brasileira que une inteligência artificial e engenharia de software para simplificar tarefas do dia a dia.</p>
-<div class="actions"><a class="btn primary" href="#projetos">Ver projetos <b style="transform:none">↓</b></a><a class="btn" href="#sobre">Sobre a Alxia <b>→</b></a></div>
-<div class="controls">Alxia Core &nbsp; / &nbsp; 01 <button aria-label="Pausar animação">Ⅱ</button></div>
-</section>
-<section id="projetos">
-<div class="label">Portfólio</div>
-<h2>Projetos em destaque<span>.</span></h2>
-<div class="grid">
-<article><div class="label">Inteligência artificial</div><h3>Nubi</h3><p>Nosso projeto de IA em desenvolvimento. Vamos apresentar as primeiras funcionalidades aqui.</p><span>Em breve</span></article>
-<article><div class="label">Educação</div><h3>Estudo Inteligente AI</h3><p>Transforme PDFs em resumos, glossários e questionários com explicações em português.</p><a href="https://github.com/Junio243/estudo-inteligente-ai">Ver no GitHub <b>→</b></a></article>
-<article><div class="label">Documentos digitais</div><h3>SignFlow</h3><p>Assine PDFs com certificado digital e confira a integridade das cópias no próprio computador.</p><a href="https://github.com/Junio243/signflow">Ver no GitHub <b>→</b></a></article>
-<article><div class="label">Validação</div><h3>CertificaPro</h3><p>Consulte a validade de certificados em um sistema dedicado à verificação desses documentos.</p><a href="https://github.com/Junio243/certifica-pro">Ver no GitHub <b>→</b></a></article>
-</div></section>
-<section id="sobre"><div class="label">Sobre a Alxia</div><h2>Software para tarefas concretas<span>.</span></h2><p>Na Alxia, partimos de uma pergunta simples. O que toma tempo de quem estuda ou trabalha com documentos? Criamos ferramentas que ajudam a organizar uma revisão, verificar um certificado ou assinar um arquivo sem sair do computador.</p></section>
-<section id="contato"><div class="label">Contato</div><h2>Vamos conversar<span>?</span></h2><a class="btn primary" href="https://github.com/Junio243">Conheça nosso perfil no GitHub <b>→</b></a></section>
-</main>
-<footer>© 2026 Alxia<a href="#inicio">Voltar ao topo <b style="transform:none">↑</b></a></footer>
-<script src="core.js"></script>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; object-src 'none'; base-uri 'none'; script-src 'self' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; img-src 'self' data:"
+    />
+    <title>Alxia | Transforme PDFs em resumos e quizzes grátis</title>
+    <meta
+      name="description"
+      content="Estude com resumos e perguntas extraídos do seu PDF. Experimente no navegador sem cadastro, confira o texto original e teste seus conhecimentos."
+    />
+    <link rel="canonical" href="https://alxia.me/" />
+    <link rel="icon" href="mark.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Alxia — Do PDF ao quiz" />
+    <meta property="og:url" content="https://alxia.me/" />
+    <meta
+      property="og:description"
+      content="Crie uma revisão interativa a partir do seu material de estudo."
+    />
+    <meta property="og:locale" content="pt_BR" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Alxia — Revisão local",
+        "url": "https://alxia.me/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+      }
+    </script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#play">Pular para o playground</a>
+    <header>
+      <div class="wrap row">
+        <a class="brand" href="./"><img src="mark.svg" alt="" />Alxia</a>
+        <nav>
+          <a href="#play">Playground</a><a href="#uso">Casos de uso</a
+          ><a href="#docs">Desenvolvedores</a><a href="#precos">Preços</a
+          ><a href="#empresa">Empresa</a>
+        </nav>
+        <button id="theme" aria-label="Alternar tema">
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-moon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+            />
+          </svg></button
+        ><a class="btn dark" href="#play"
+          >Testar grátis
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-arrow-up-right"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" />
+          </svg> </a
+        ><button id="menu" aria-label="Menu" aria-expanded="false">
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-menu"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M4 5h16" />
+            <path d="M4 12h16" />
+            <path d="M4 19h16" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main>
+      <div class="hero">
+        <div class="wrap split">
+          <div class="intro">
+            <small class="badge">
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-sparkles"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+                />
+                <path d="M20 2v4" />
+                <path d="M22 4h-4" />
+                <circle cx="4" cy="20" r="2" />
+              </svg>
+              Estudo Inteligente AI</small
+            >
+            <h1>Transforme PDFs<br />em resumos<br /><em>e quizzes.</em></h1>
+            <p>
+              Revise para provas e concursos sem criar perguntas à mão. Envie
+              seu material, pratique e confira cada resposta no texto original.
+            </p>
+            <div class="row">
+              <a href="#play" class="btn">
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-upload"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 3v12" />
+                  <path d="m17 8-5-5-5 5" />
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                </svg>
+                Testar grátis</a
+              ><a href="#como" class="btn outline">
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-circle-play"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"
+                  />
+                  <circle cx="12" cy="12" r="10" />
+                </svg>
+                Como funciona</a
+              >
+            </div>
+            <aside>
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-check"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Sem cadastro
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-check"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Grátis no navegador
+            </aside>
+          </div>
+          <div class="scene">
+            <div class="orbit"></div>
+            <div class="orbit other"></div>
+            <div class="panel">
+              <div class="row file">
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-file-text"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+                  />
+                  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+                  <path d="M10 9H8" />
+                  <path d="M16 13H8" />
+                  <path d="M16 17H8" />
+                </svg>
+                Biologia celular.pdf
+                <span class="tag">
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-sparkles"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+                    />
+                    <path d="M20 2v4" />
+                    <path d="M22 4h-4" />
+                    <circle cx="4" cy="20" r="2" />
+                  </svg>
+                  Quiz</span
+                >
+              </div>
+              <div class="quiz">
+                <div class="row">
+                  <strong id="count"></strong><span id="score"></span>
+                </div>
+                <progress max="3" value="1"></progress>
+                <h3 id="question"></h3>
+                <div id="options"></div>
+                <div class="row end">
+                  <span aria-live="polite" id="feedback"
+                    >Escolha uma alternativa</span
+                  ><button id="next">
+                    Próxima
+                    <svg
+                      aria-hidden="true"
+                      class="lucide lucide-arrow-right"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="tile pdf" aria-hidden="true">
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-file-text"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+                />
+                <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+                <path d="M10 9H8" />
+                <path d="M16 13H8" />
+                <path d="M16 17H8" />
+              </svg>
+              <b>PDF</b>
+            </div>
+            <div class="tile magic" aria-hidden="true">
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-sparkles"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+                />
+                <path d="M20 2v4" />
+                <path d="M22 4h-4" />
+                <circle cx="4" cy="20" r="2" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="proof">
+        <div class="wrap row">
+          <a href="#empresa">
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-git-fork"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="18" r="3" />
+              <circle cx="6" cy="6" r="3" />
+              <circle cx="18" cy="6" r="3" />
+              <path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9" />
+              <path d="M12 12v3" />
+            </svg>
+            <div>
+              <b>56 repositórios públicos</b><br />Perfil de Junio243
+            </div></a
+          ><a href="#dados">
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-circle-check-big"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M21.801 10A10 10 0 1 1 17 3.335" />
+              <path d="m9 11 3 3L22 4" />
+            </svg>
+            <div>
+              <b>9 de 9 testes passaram</b><br />Estudo Inteligente AI
+            </div></a
+          ><a href="#seguranca">
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-shield-check"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+              />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+            <div>
+              <b>Processamento local</b><br />Seu PDF fica no dispositivo
+            </div></a
+          >
+        </div>
+      </div>
+      <section id="play">
+        <small>Playground</small>
+        <h2>Teste com o seu material</h2>
+        <p>
+          Escolha um exemplo ou importe um PDF com texto selecionável. Este modo
+          usa análise estatística local, sem Gemini.
+        </p>
+        <div class="cols">
+          <article>
+            <div id="samples" class="row"></div>
+            <label for="source">Texto para revisão</label
+            ><textarea id="source" maxlength="30000"></textarea>
+            <div class="row">
+              <label class="btn outline" for="pdf">
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-upload"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 3v12" />
+                  <path d="m17 8-5-5-5 5" />
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                </svg>
+                PDF</label
+              ><input type="file" id="pdf" accept="application/pdf" /><button
+                class="btn"
+                id="generate"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-sparkles"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+                  />
+                  <path d="M20 2v4" />
+                  <path d="M22 4h-4" />
+                  <circle cx="4" cy="20" r="2" />
+                </svg>
+                Gerar revisão
+              </button>
+            </div>
+            <p id="notice" role="status">
+              Até 10 MB, 40 páginas e 30 mil caracteres.
+            </p>
+          </article>
+          <article id="output" aria-live="polite"></article>
+        </div>
+      </section>
+      <section id="uso">
+        <small>Casos de uso</small>
+        <h2>Uma revisão para cada rotina</h2>
+        <div id="roles" class="row"></div>
+        <article id="case" aria-live="polite"></article>
+      </section>
+      <section id="como">
+        <small>Como funciona</small>
+        <h2>Do arquivo à resposta</h2>
+        <div class="grid">
+          <article>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-file-up"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+              />
+              <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+              <path d="M12 12v6" />
+              <path d="m15 15-3-3-3 3" />
+            </svg>
+            <h3>1. Extração</h3>
+            O PDF.js lê as páginas no seu navegador. Imagens exigem OCR prévio.
+          </article>
+          <article>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-brain"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 18V5" />
+              <path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" />
+              <path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" />
+              <path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" />
+              <path d="M18 18a4 4 0 0 0 2-7.465" />
+              <path
+                d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517"
+              />
+              <path d="M6 18a4 4 0 0 1-2-7.465" />
+              <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" />
+            </svg>
+            <h3>2. Seleção</h3>
+            O algoritmo pontua frases pela frequência das palavras relevantes.
+          </article>
+          <article>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-list-checks"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M13 5h8" />
+              <path d="M13 12h8" />
+              <path d="M13 19h8" />
+              <path d="m3 17 2 2 4-4" />
+              <path d="m3 7 2 2 4-4" />
+            </svg>
+            <h3>3. Exercício</h3>
+            Uma palavra fica oculta. Tente recuperá-la sem ler o resumo.
+          </article>
+          <article>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-book-open-check"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 5v16" />
+              <path d="m16 12 2 2 4-4" />
+              <path
+                d="M22 6V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2h4.001A2 2 0 0 0 22 17v-1.344"
+              />
+            </svg>
+            <h3>4. Conferência</h3>
+            Compare a resposta com a frase e a página de origem.
+          </article>
+        </div>
+        <h3>Integrações do projeto</h3>
+        <div class="row links">
+          <a href="https://mozilla.github.io/pdf.js/">
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-file-text"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+              />
+              <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+              <path d="M10 9H8" />
+              <path d="M16 13H8" />
+              <path d="M16 17H8" />
+            </svg>
+            PDF.js</a
+          ><a href="https://github.com/Junio243/estudo-inteligente-ai">
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-git-fork"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="18" r="3" />
+              <circle cx="6" cy="6" r="3" />
+              <circle cx="18" cy="6" r="3" />
+              <path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9" />
+              <path d="M12 12v3" />
+            </svg>
+            GitHub</a
+          ><a href="https://estudo-inteligente-ai.onrender.com">
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-sparkles"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+              />
+              <path d="M20 2v4" />
+              <path d="M22 4h-4" />
+              <circle cx="4" cy="20" r="2" />
+            </svg>
+            Versão com Gemini ↗</a
+          >
+        </div>
+        <p>
+          Na versão externa, o texto segue para o Google Gemini e o histórico
+          fica no navegador. Evite documentos confidenciais.
+        </p>
+      </section>
+      <section id="precos">
+        <small>Preços</small>
+        <h2>Quanto custa estudar?</h2>
+        <div class="cols">
+          <article>
+            <small>Recomendado · Local</small>
+            <h3>Grátis · R$ 0</h3>
+            Uma revisão por vez, sem cota mensal ou limite por minuto. Até 30
+            mil caracteres por revisão. Sem histórico persistente ou SLA. Ao
+            exceder o limite, divida o documento.
+            <label for="volume">Revisões por mês</label
+            ><input
+              type="range"
+              id="volume"
+              min="1"
+              max="1000"
+              value="50"
+            /><output id="cost">50 revisões · R$ 0/mês</output>
+          </article>
+          <article>
+            <small>Instituições</small>
+            <h3>Consulta de viabilidade</h3>
+            Para escolas e equipes que precisam de integração ou implantação
+            própria. Ainda não há plano pago, franquia ou SLA contratado.<br /><a
+              class="btn outline"
+              href="#contato"
+              >Falar sobre parceria
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-arrow-right"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </article>
+        </div>
+        <details>
+          <summary>Há assinatura, renovação ou reembolso?</summary>
+          O modo local não pede cartão. Não há renovação, cancelamento, nota
+          fiscal, cobrança anual ou pagamento a reembolsar.
+        </details>
+        <details>
+          <summary>Estudantes e startups precisam solicitar desconto?</summary>
+          Não. O mesmo acesso gratuito está disponível para todos. Serviços
+          externos têm condições próprias.
+        </details>
+      </section>
+      <section id="docs">
+        <small>Desenvolvedores</small>
+        <h2>Execute e adapte o projeto</h2>
+        <p>
+          Para abrir o playground local, use Git e Python 3. Execute os comandos
+          e acesse http://localhost:8000. Não há API pública, SDK ou token
+          necessário.
+        </p>
+        <article>
+          <button id="copy">
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-copy"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+              <path
+                d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"
+              />
+            </svg>
+            Copiar
+          </button>
+          <pre><code>git clone -b design/alxia-3d https://github.com/Junio243/alxia-site.git
+cd alxia-site
+python3 -m http.server 8000 --bind 127.0.0.1</code></pre>
+        </article>
+        <details>
+          <summary>Receitas para a versão com IA</summary>
+          <p>
+            Com Node 22, siga o
+            <a
+              href="https://github.com/Junio243/estudo-inteligente-ai#executar-localmente"
+              >guia do projeto</a
+            >. Use uma chave de desenvolvimento restrita apenas em ambiente
+            local. Variáveis VITE entram no bundle público.
+          </p>
+          <a
+            href="https://github.com/Junio243/estudo-inteligente-ai/tree/main/services"
+            >Serviços de geração e parsing</a
+          >
+          ·
+          <a
+            href="https://github.com/Junio243/estudo-inteligente-ai/tree/main/tests"
+            >Testes de regressão</a
+          >
+        </details>
+        <details id="dados">
+          <summary>Engenharia · Como medimos a revisão</summary>
+          <p>
+            No exemplo de Biologia, quatro frases geraram três exercícios. Em
+            100 execuções consecutivas no Chromium 156 em Linux, a mediana da
+            análise ficou abaixo de 0,1 ms e a maior duração foi 21,8 ms. Ensaio
+            local de 22/12/2026 com o texto já carregado. Não representa o tempo
+            de leitura de PDFs grandes.
+          </p>
+          <p>
+            O tempo exibido a cada geração usa performance.now() e inclui a
+            análise do texto, sem leitura do PDF ou renderização. Compare no
+            mesmo dispositivo com o mesmo texto. Menos frases podem facilitar a
+            revisão, mas também eliminar contexto. Confira o original.
+          </p>
+          <p>
+            Em 22/12/2026, npm test passou em 9 de 9 testes de software no
+            <a
+              href="https://github.com/Junio243/estudo-inteligente-ai/commit/$(git -C ../estudo rev-parse HEAD)"
+              >commit testado</a
+            >. A suíte cobre parsing, histórico e buscas. Precisão pedagógica
+            não foi medida.
+          </p>
+        </details>
+        <details>
+          <summary>Notas de versão</summary>
+          22/12/2026 · Prévia de revisão local com PDF, resumo extrativo e
+          exercícios de lacunas.
+          <a
+            href="https://github.com/Junio243/alxia-site/commits/design/alxia-3d/"
+            >Histórico de alterações</a
+          >
+        </details>
+        <details>
+          <summary>Status deste site</summary>
+          <button class="btn outline" id="ping">Verificar agora</button>
+          <p id="result" role="status">
+            Teste HTTP sob demanda a partir da sua conexão. Sem monitoramento
+            regional ou histórico de disponibilidade.
+          </p>
+        </details>
+      </section>
+      <section id="seguranca">
+        <small>Segurança e privacidade</small>
+        <h2>Seu texto fica no navegador</h2>
+        <p>
+          O playground local não envia o material para treinamento nem grava o
+          conteúdo em um banco de dados. Recarregar a página reinicia a sessão.
+        </p>
+        <details>
+          <summary>Proteções e limites</summary>
+          O texto é tratado como conteúdo, sem execução de instruções do
+          documento. As frases vêm da fonte e podem estar incompletas ou
+          erradas. Não há moderação automática. Use apenas documentos
+          confiáveis. A página estática não oferece contas, RBAC, SSO, auditoria
+          ou armazenamento remoto de arquivos. Não declaramos certificações,
+          conformidade auditada ou DPA vigente.
+        </details>
+        <details id="privacidade">
+          <summary>Privacidade, provedores e cookies</summary>
+          O GitHub Pages pode registrar IP e dados técnicos de acesso. A
+          preferência de cookies e o tema podem ser salvos neste dispositivo. Se
+          configurado e autorizado, o Google Analytics recebe ações de uso, sem
+          o texto inserido. A versão externa usa Render e Google Gemini e segue
+          políticas próprias. Para solicitar informações ou exercer direitos
+          sobre seus dados, consulte o
+          <a href="#contato">canal de privacidade</a>. Não publique dados
+          pessoais em issues.<br /><button class="btn outline" id="prefs">
+            Preferências de cookies
+          </button>
+        </details>
+        <details id="termos">
+          <summary>Termos de uso</summary>
+          Você mantém seus direitos sobre o material enviado. Use apenas
+          conteúdo autorizado. Trechos reproduzidos continuam sujeitos aos
+          direitos originais. Não use o serviço para fraude, violação de
+          direitos ou abuso de sistemas. Revise as saídas antes de utilizá-las.
+          Não garantimos exatidão ou disponibilidade contínua. Permanecem
+          aplicáveis as garantias legais obrigatórias.
+        </details>
+      </section>
+      <section id="empresa">
+        <small>Empresa</small>
+        <h2>Conheça a Alxia</h2>
+        <p>
+          Somos uma startup brasileira de software e IA com projetos em educação
+          e documentos digitais.
+          <a href="https://github.com/Junio243">Alexandre Júnio Canuto Lopes</a>
+          mantém o Estudo Inteligente AI. Seu perfil no GitHub registrava 56
+          repositórios públicos em 22/12/2026.
+        </p>
+        <div class="grid">
+          <article>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-sparkles"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+              />
+              <path d="M20 2v4" />
+              <path d="M22 4h-4" />
+              <circle cx="4" cy="20" r="2" />
+            </svg>
+            <h3>Nubi</h3>
+            Projeto de IA da Alxia em desenvolvimento.
+          </article>
+          <article>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-graduation-cap"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"
+              />
+              <path d="M22 10v6" />
+              <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+            </svg>
+            <h3>Estudo Inteligente AI</h3>
+            <a href="https://github.com/Junio243/estudo-inteligente-ai"
+              >Revisão com Gemini ↗</a
+            >
+          </article>
+          <article>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-pen-tool"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="m18 13-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18"
+              />
+              <path
+                d="M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704z"
+              />
+              <path d="m3 3 6.586 6.586" />
+              <circle cx="11" cy="11" r="2" />
+            </svg>
+            <h3>SignFlow</h3>
+            <a href="https://github.com/Junio243/signflow"
+              >Assinatura de PDFs ↗</a
+            >
+          </article>
+          <article>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-award"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"
+              />
+              <circle cx="12" cy="8" r="6" />
+            </svg>
+            <h3>CertificaPro</h3>
+            <a href="https://github.com/Junio243/certifica-pro"
+              >Validar certificados ↗</a
+            >
+          </article>
+        </div>
+        <details>
+          <summary>Carreiras e imprensa</summary>
+          O projeto de estudo usa React, TypeScript e Vite. Sem vagas anunciadas
+          aqui. Para imprensa, use a
+          <a download href="mark.svg">marca em SVG</a> nas cores violeta
+          #7045FA, carvão #17152A e branco #FFFFFF.
+        </details>
+        <h3 id="contato">Contato e comunidade</h3>
+        <div class="row links">
+          <a href="https://github.com/Junio243"
+            >Comercial, parcerias e privacidade ↗</a
+          ><a href="https://github.com/Junio243/estudo-inteligente-ai/issues"
+            >Suporte público ↗</a
+          ><a href="https://github.com/Junio243/alxia-site/security"
+            >Segurança ↗</a
+          >
+        </div>
+        <p>
+          Confira a disponibilidade de reporte privado no GitHub antes de enviar
+          detalhes sensíveis.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap row">
+        <a class="brand" href="./"><img src="mark.svg" alt="" />Alxia</a>
+        <div>
+          Produto<a href="#play">Playground</a><a href="#precos">Preços</a>
+        </div>
+        <div>
+          Desenvolvedores<a href="#docs">Guia rápido</a
+          ><a href="#dados">Benchmarks</a>
+        </div>
+        <div>
+          Empresa<a href="#empresa">Equipe e projetos</a
+          ><a href="#contato">Contato</a>
+        </div>
+        <div>
+          Recursos<a href="#uso">Casos de uso</a><a href="#como">Integrações</a>
+        </div>
+        <div>
+          Legal<a href="#termos">Termos</a
+          ><a href="#privacidade">Privacidade</a>
+        </div>
+      </div>
+    </footer>
+    <dialog>
+      <h3>Cookies opcionais</h3>
+      <p id="cookies"></p>
+      <form method="dialog">
+        <button value="no">Recusar</button><button value="yes">Aceitar</button>
+      </form>
+    </dialog>
+    <script type="module" src="app.js"></script>
+  </body>
 </html>
