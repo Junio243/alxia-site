@@ -407,6 +407,7 @@ footer .wrap {
   font-weight: bold;
 }
 footer div a:not(.brand) {
+  overflow-wrap: anywhere;
   display: block;
   color: var(--muted);
   margin-top: 12px;
