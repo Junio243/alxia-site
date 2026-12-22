@@ -1,57 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ALXIA — Projetos de IA</title>
-<meta name="description" content="ALXIA: startup de projetos de inteligência artificial, incluindo a Nubi.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alxia — Inteligência artificial e software</title>
+<meta name="description" content="Conheça a Alxia, startup brasileira de inteligência artificial e engenharia de software, e nossos projetos para educação e documentos digitais.">
 <style>
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: system-ui, sans-serif; background: #0b0f1a; color: #e8ecf5; line-height: 1.6; }
-header { display: flex; justify-content: space-between; align-items: center; padding: 1.25rem 2rem; }
-.logo { font-size: 1.5rem; font-weight: 800; letter-spacing: .2em; }
-nav a { color: #aab4cc; text-decoration: none; margin-left: 1.5rem; }
-main { max-width: 960px; margin: 0 auto; padding: 2rem; }
-.hero { text-align: center; padding: 4rem 1rem; }
-.hero h1 { font-size: 3.5rem; letter-spacing: .15em; }
-.hero p { color: #aab4cc; font-size: 1.2rem; margin-top: 1rem; }
-section { padding: 2.5rem 0; border-top: 1px solid #1e2740; }
-h2 { font-size: 1.8rem; margin-bottom: 1rem; }
-.card { background: #121830; border: 1px solid #1e2740; border-radius: 12px; padding: 1.5rem; margin-top: 1rem; }
-a { color: #6ea8ff; }
-footer { text-align: center; color: #7c87a3; padding: 2rem; border-top: 1px solid #1e2740; }
+@font-face{font-family:Manrope;src:url(Manrope.ttf)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;--green:#70ffcd;--line:#ffffff20}
+body{margin:0;background:#060909;color:#fafafa;font:500 16px Manrope,sans-serif}
+header,main,footer{width:min(86%,1320px);margin:auto}
+header,nav,a,footer,.actions,.label,.controls{display:flex;align-items:center}
+header,footer{justify-content:space-between;height:96px}
+header{position:relative;z-index:2}
+a{color:inherit;text-decoration:none;gap:12px;transition:.25s}
+nav{gap:40px;font-size:14px;color:#b4baba}
+nav a:first-child{color:white;position:relative}
+nav a:first-child:after{content:'';position:absolute;width:5px;height:5px;background:var(--green);border-radius:50%;bottom:-12px;left:45%}
+.logo{font-size:29px;letter-spacing:-1.6px;font-weight:800;gap:9px}
+.btn,button{border:1px solid #ffffff40;border-radius:40px;padding:15px 25px;font-size:15px;font-weight:700;justify-content:center}
+header .btn{padding:12px 21px;font-size:14px}
+b{transform:rotate(-45deg);font:22px/1 Arial;color:var(--green)}
+a:hover,button:hover{color:var(--green);border-color:var(--green)}
+.primary{background:var(--green);color:#071412;border-color:transparent}
+.primary:hover{background:white;color:black}
+.primary b{color:inherit}
+.hero{position:relative;padding:clamp(78px,7.6vw,120px) 0 110px;isolation:isolate}
+body{overflow-x:clip}
+.art{position:absolute;inset:0 -8% 0 -8%;overflow:hidden;z-index:-1;background:radial-gradient(ellipse 37% 60% at 75% 48%,#06302b88,transparent)}
+canvas{position:absolute;width:min(57vw,880px);aspect-ratio:1;top:46%;left:74%;transform:translate(-50%,-50%)}
+.label,.controls{font:12px monospace;text-transform:uppercase;letter-spacing:1.7px;color:var(--green);gap:13px}
+.label:before{content:'';width:30px;height:1px;background:currentColor}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(56px,6.05vw,94px);line-height:1.055;letter-spacing:-.063em;margin:28px 0;font-weight:600}
+span{color:var(--green)}
+p{color:#adb7b6;line-height:1.7;font-size:clamp(16px,1.3vw,20px);max-width:48ch}
+.actions{gap:16px;margin-top:36px}
+.controls{position:absolute;bottom:34px;right:0;color:#91a4a0;font-size:10px}
+button{background:transparent;color:white;cursor:pointer;padding:0;width:36px;height:36px;font-size:13px}
+section+section,footer{border-top:1px solid var(--line)}
+section+section{padding:76px 0}
+h2{font-size:clamp(36px,4vw,64px);letter-spacing:-.05em;font-weight:600;margin:16px 0 36px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+article{padding:32px;background:linear-gradient(125deg,#101818,#090e0e);border:1px solid var(--line);border-radius:20px}
+h3{font-size:28px;letter-spacing:-1px;margin:26px 0 12px}
+article p{font-size:16px;margin-bottom:24px}
+article a,#contato a{width:fit-content}
+footer{color:#aab5b3;font-size:14px}
+@media(max-width:850px){
+nav{gap:18px}.hero p{max-width:46%}.btn{padding:13px 17px}
+}
+@media(max-width:720px){
+header{height:78px}nav{display:none}.hero{padding:45px 0 94vw}.hero p{max-width:none}h1{font-size:11vw;margin:21px 0}.label{font-size:10px}.grid{grid-template-columns:1fr}
+.art{background:radial-gradient(ellipse 50% 25% at 50% 76%,#07352e99,transparent)}
+canvas{width:100vw;left:50%;top:auto;bottom:18px;transform:none;translate:-50% 0}
+.actions{gap:9px;margin-top:25px}.btn,header .btn{font-size:13px;padding:12px 14px;gap:7px}
+.controls{bottom:10px}.logo{font-size:24px}section+section{padding:48px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-</head>
-<body>
-<header>
-<div class="logo">ALXIA</div>
-<nav>
-<a href="#projetos">Projetos de IA</a>
-<a href="#nubi">Nubi</a>
-<a href="#contato">Contato</a>
-</nav>
+<header id="inicio">
+<a class="logo" href="#inicio"><svg width="38" height="36" viewBox="0 0 40 36" fill="#70ffcd"><path d="M0 34 17 2H26L9 34ZM14 34l11-21 11 21H27l-2-5-2.5 5Z"/></svg>Alxia</a>
+<nav><a href="#inicio">Início</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre a Alxia</a></nav>
+<a class="btn" href="#contato">Fale conosco <b>→</b></a>
 </header>
 <main>
-<div class="hero">
-<h1>ALXIA</h1>
-<p>Startup de projetos de inteligência artificial.</p>
-</div>
+<section class="hero">
+<div class="art"><canvas width="1200" height="1200" aria-hidden="true"></canvas></div>
+<div class="label">Tecnologia & inovação</div>
+<h1>Inteligência<br>artificial com<br><span>impacto real.</span></h1>
+<p>Somos a Alxia, uma startup brasileira que une inteligência artificial e engenharia de software para simplificar tarefas do dia a dia.</p>
+<div class="actions"><a class="btn primary" href="#projetos">Ver projetos <b style="transform:none">↓</b></a><a class="btn" href="#sobre">Sobre a Alxia <b>→</b></a></div>
+<div class="controls">Alxia Core &nbsp; / &nbsp; 01 <button aria-label="Pausar animação">Ⅱ</button></div>
+</section>
 <section id="projetos">
-<h2>Projetos de IA</h2>
-<p>Desenvolvemos soluções de inteligência artificial para automatizar processos, analisar dados e criar produtos digitais inteligentes.</p>
-</section>
-<section id="nubi">
-<h2>Nubi</h2>
-<div class="card">
-<h3>Nubi</h3>
-<p>Projeto de IA da ALXIA. Em breve, mais informações sobre a Nubi nesta página.</p>
-</div>
-</section>
-<section id="contato">
-<h2>Contato</h2>
-<p>Quer falar com a ALXIA? Entre em contato pelo GitHub: <a href="https://github.com/Junio243">github.com/Junio243</a></p>
-</section>
+<div class="label">Portfólio</div>
+<h2>Projetos em destaque<span>.</span></h2>
+<div class="grid">
+<article><div class="label">Inteligência artificial</div><h3>Nubi</h3><p>Nosso projeto de IA em desenvolvimento. Vamos apresentar as primeiras funcionalidades aqui.</p><span>Em breve</span></article>
+<article><div class="label">Educação</div><h3>Estudo Inteligente AI</h3><p>Transforme PDFs em resumos, glossários e questionários com explicações em português.</p><a href="https://github.com/Junio243/estudo-inteligente-ai">Ver no GitHub <b>→</b></a></article>
+<article><div class="label">Documentos digitais</div><h3>SignFlow</h3><p>Assine PDFs com certificado digital e confira a integridade das cópias no próprio computador.</p><a href="https://github.com/Junio243/signflow">Ver no GitHub <b>→</b></a></article>
+<article><div class="label">Validação</div><h3>CertificaPro</h3><p>Consulte a validade de certificados em um sistema dedicado à verificação desses documentos.</p><a href="https://github.com/Junio243/certifica-pro">Ver no GitHub <b>→</b></a></article>
+</div></section>
+<section id="sobre"><div class="label">Sobre a Alxia</div><h2>Software para tarefas concretas<span>.</span></h2><p>Na Alxia, partimos de uma pergunta simples. O que toma tempo de quem estuda ou trabalha com documentos? Criamos ferramentas que ajudam a organizar uma revisão, verificar um certificado ou assinar um arquivo sem sair do computador.</p></section>
+<section id="contato"><div class="label">Contato</div><h2>Vamos conversar<span>?</span></h2><a class="btn primary" href="https://github.com/Junio243">Conheça nosso perfil no GitHub <b>→</b></a></section>
 </main>
-<footer>© 2026 ALXIA — alxia.me</footer>
-</body>
+<footer>© 2026 Alxia<a href="#inicio">Voltar ao topo <b style="transform:none">↑</b></a></footer>
+<script src="core.js"></script>
 </html>
