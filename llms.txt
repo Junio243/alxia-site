@@ -1,5 +1,5 @@
 # Alxia
-> Ferramentas educacionais e de documentos digitais.
-- [Playground local](https://alxia.me/#play): resumos extrativos e exercícios com PDFs em português.
-- [Projeto com Gemini](https://github.com/Junio243/estudo-inteligente-ai)
+> A Nubi é o produto principal da Alxia. Aplicativo para coordenar agentes de IA no computador.
+- [Simulação de equipes](https://alxia.me/#play)
+- [Como funciona](https://alxia.me/#como)
 - [Privacidade](https://alxia.me/#privacidade)
