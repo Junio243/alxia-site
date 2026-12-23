@@ -176,15 +176,6 @@ function save(key, value) {
     localStorage.setItem(key, value);
   } catch {}
 }
-function theme(dark) {
-  document.documentElement.classList.toggle("night", dark);
-  $("#theme").setAttribute("aria-pressed", dark);
-}
-theme(read("theme") === "night");
-$("#theme").onclick = () => {
-  theme(!document.documentElement.classList.contains("night"));
-  save("theme", document.documentElement.className);
-};
 $("#menu").onclick = () =>
   $("#menu").setAttribute("aria-expanded", $("nav").classList.toggle("open"));
 $("nav").onclick = () => {
@@ -229,3 +220,10 @@ document
   .querySelectorAll('a[href="#precos"]')
   .forEach((a) => (a.onclick = () => track("pricing_click")));
 show();
+document.querySelectorAll(".sat").forEach(
+  (link) =>
+    (link.onclick = () => {
+      $("#agents").dataset.focus = link.dataset.role;
+    }),
+);
+export { cases };

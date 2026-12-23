@@ -33,6 +33,7 @@
       }
     </script>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="effects.css" />
   </head>
   <body>
     <a class="skip" href="#play">Pular para o playground</a>
@@ -44,26 +45,8 @@
           ><a href="#docs">Desenvolvedores</a><a href="#precos">Preços</a
           ><a href="#empresa">Empresa</a>
         </nav>
-        <button id="theme" aria-label="Alternar tema">
-          <svg
-            aria-hidden="true"
-            class="lucide lucide-moon"
-            xmlns="http://www.w3.org/2000/svg"
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path
-              d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
-            />
-          </svg></button
-        ><a class="btn dark" href="#play"
-          >Ver demo
+        <a class="btn openDemo" href="#play"
+          >Abrir demo
           <svg
             aria-hidden="true"
             class="lucide lucide-arrow-up-right"
@@ -103,42 +86,21 @@
     </header>
     <main>
       <div class="hero">
+        <div id="aurora"></div>
         <div class="wrap split">
           <div class="intro">
-            <small class="badge">
-              <svg
-                aria-hidden="true"
-                class="lucide lucide-sparkles"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path
-                  d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
-                />
-                <path d="M20 2v4" />
-                <path d="M22 4h-4" />
-                <circle cx="4" cy="20" r="2" />
-              </svg>
-              Nubi · Prévia interativa</small
-            >
-            <h1><em>Nubi</em>, sua equipe<br />de agentes de IA.</h1>
+            <small class="badge"><i></i> Nubi para desktop</small>
+            <h1>Sua equipe de<br /><em>agentes de IA.</em></h1>
             <p>
-              Delegue pesquisa, análise e escrita a agentes de IA sem alternar
-              entre conversas. A Nubi reúne sua equipe em um só aplicativo no
-              computador.
+              Com a Nubi, você delega pesquisa, análise e escrita a agentes que
+              trabalham juntos no seu computador.
             </p>
             <div class="row">
-              <a class="btn" href="#play">
+              <a href="#play" class="btn"
+                >Montar equipe
                 <svg
                   aria-hidden="true"
-                  class="lucide lucide-plus"
+                  class="lucide lucide-arrow-right"
                   xmlns="http://www.w3.org/2000/svg"
                   width="24"
                   height="24"
@@ -150,10 +112,9 @@
                   stroke-linejoin="round"
                 >
                   <path d="M5 12h14" />
-                  <path d="M12 5v14" />
-                </svg>
-                Montar equipe</a
-              ><a class="btn outline" href="#como">
+                  <path d="m12 5 7 7-7 7" />
+                </svg> </a
+              ><a href="#demo" class="btn outline">
                 <svg
                   aria-hidden="true"
                   class="lucide lucide-circle-play"
@@ -172,7 +133,7 @@
                   />
                   <circle cx="12" cy="12" r="10" />
                 </svg>
-                Como funciona</a
+                Ver demonstração</a
               >
             </div>
             <aside>
@@ -191,7 +152,7 @@
               >
                 <path d="M20 6 9 17l-5-5" />
               </svg>
-              Demo sem cadastro
+              Sem cadastro
               <svg
                 aria-hidden="true"
                 class="lucide lucide-check"
@@ -207,128 +168,120 @@
               >
                 <path d="M20 6 9 17l-5-5" />
               </svg>
-              Sem instalação
+              Simulação gratuita
             </aside>
           </div>
-          <div class="scene">
-            <div class="orbit"></div>
-            <div class="orbit other"></div>
-            <div class="panel">
-              <div class="row file">
-                <img src="mark.svg" width="22" alt="" /> Nubi
-                <span class="tag">Simulação</span>
-              </div>
-              <div class="team">
-                <small>Objetivo da equipe</small>
-                <h3 id="goal">Preparar o relatório semanal de vendas</h3>
-                <div id="agents"></div>
-                <div class="row">
-                  <button id="previous" aria-label="Exemplo anterior">
-                    <svg
-                      aria-hidden="true"
-                      class="lucide lucide-arrow-left"
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m12 19-7-7 7-7" />
-                      <path d="M19 12H5" />
-                    </svg></button
-                  ><span id="step"></span
-                  ><button id="next" aria-label="Próximo exemplo">
-                    <svg
-                      aria-hidden="true"
-                      class="lucide lucide-arrow-right"
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M5 12h14" />
-                      <path d="m12 5 7 7-7 7" />
-                    </svg>
-                  </button>
-                </div>
-              </div>
-            </div>
-            <img src="nubi.svg" alt="" class="cloud" />
+          <div class="universe">
+            <div class="ring"></div>
+            <div class="ring r2"></div>
+            <div id="bot"><img src="nubi.svg" alt="Nubi" /></div>
+            <a href="#demo" data-role="0" class="sat search">
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-search"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m21 21-4.34-4.34" />
+                <circle cx="11" cy="11" r="8" />
+              </svg>
+              Pesquisa</a
+            ><a href="#demo" data-role="1" class="sat chart">
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chart-no-axes-column"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 21v-6" />
+                <path d="M12 21V3" />
+                <path d="M19 21V9" />
+              </svg>
+              Análise</a
+            ><a href="#demo" data-role="2" class="sat write">
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-pen-line"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M13 21h8" />
+                <path
+                  d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"
+                />
+              </svg>
+              Redação</a
+            >
           </div>
         </div>
       </div>
-      <div class="proof">
-        <div class="wrap row">
-          <a href="#como">
-            <svg
-              aria-hidden="true"
-              class="lucide lucide-monitor"
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <rect width="20" height="14" x="2" y="3" rx="2" />
-              <line x1="8" x2="16" y1="21" y2="21" />
-              <line x1="12" x2="12" y1="17" y2="21" />
-            </svg>
-            <b>Windows, macOS e Linux</b></a
-          ><a href="#play">
-            <svg
-              aria-hidden="true"
-              class="lucide lucide-users"
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-              <path d="M16 3.128a4 4 0 0 1 0 7.744" />
-              <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-              <circle cx="9" cy="7" r="4" />
-            </svg>
-            <b>Equipes personalizáveis</b></a
-          ><a href="#seguranca">
-            <svg
-              aria-hidden="true"
-              class="lucide lucide-shield-check"
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path
-                d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
-              />
-              <path d="m9 12 2 2 4-4" />
-            </svg>
-            <b>Controle sobre as tarefas</b></a
-          >
+      <div class="wrap demo" id="demo">
+        <div class="demoHead">
+          <div>
+            <small>Simulação interativa</small>
+            <h2 id="goal" aria-live="polite"></h2>
+          </div>
+          <div class="row">
+            <button id="previous" aria-label="Exemplo anterior">
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-arrow-left"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m12 19-7-7 7-7" />
+                <path d="M19 12H5" />
+              </svg></button
+            ><span id="step"></span
+            ><button id="next" aria-label="Próximo exemplo">
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-arrow-right"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </button>
+          </div>
         </div>
+        <div id="agents"></div>
       </div>
       <section id="play">
         <small>Playground da Nubi</small>
@@ -372,8 +325,13 @@
       <section id="uso">
         <small>Casos de uso</small>
         <h2>Uma equipe para cada rotina</h2>
-        <div id="roles" class="row"></div>
-        <article id="case" aria-live="polite"></article>
+        <div id="examples">
+          <div id="roles" class="row"></div>
+          <div class="cols">
+            <article id="case" aria-live="polite"></article>
+            <div id="stack"></div>
+          </div>
+        </div>
       </section>
       <section id="como">
         <small>Como funciona</small>
@@ -566,8 +524,8 @@ Escreva um resumo com as fontes e aguarde minha aprovação.</code></pre>
         </p>
         <details id="privacidade">
           <summary>Privacidade e cookies</summary>
-          O site guarda preferências de tema e consentimento no dispositivo. O
-          GitHub Pages pode registrar IP e dados de acesso. Se configurado e
+          O site guarda a preferência de consentimento no dispositivo. O GitHub
+          Pages pode registrar IP e dados de acesso. Se configurado e
           autorizado, o Google Analytics recebe eventos de interação sem o texto
           do objetivo. Para solicitações de privacidade, consulte o
           <a href="#contato">contato da Alxia</a>.<br /><button
@@ -695,5 +653,6 @@ Escreva um resumo com as fontes e aguarde minha aprovação.</code></pre>
       </form>
     </dialog>
     <script type="module" src="app.js"></script>
+    <script type="module" src="effects.js"></script>
   </body>
 </html>
