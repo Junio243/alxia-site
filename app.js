@@ -127,7 +127,7 @@ source.oninput = () => {
 $("#generate").onclick = () => {
   generate(cases.find((x) => x[2].test(source.value.toLowerCase())) || general);
   track("team_preview");
-  if (innerWidth < 881) $("#output").scrollIntoView();
+  if (innerWidth < 881) $(".simulator").scrollIntoView();
 };
 choose("#roles", cases, (i) => {
   const item = cases[i];

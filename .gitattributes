@@ -1,0 +1,4 @@
+*.pdf binary
+stage.js linguist-generated=true -whitespace
+effects.js linguist-generated=true
+effects.css linguist-generated=true

@@ -1,17 +1,17 @@
 .resume {
-  width: min(88%, 800px);
+  width: min(90%, 960px);
   margin: auto;
-  padding: 85px 0 30px;
+  padding: 75px 0 26px;
 }
 .profile,
-.entry,
-.cvEnd {
+.cvEnd,
+.certs {
   display: flex;
   align-items: center;
-  gap: 25px;
+  gap: 24px;
 }
 .profile h1 {
-  font-size: clamp(32px, 4vw, 45px);
+  font-size: clamp(32px, 4vw, 48px);
   letter-spacing: -0.058em;
 }
 .profile p {
@@ -19,10 +19,11 @@
   margin-top: 10px;
 }
 .summary {
-  font-size: 19px;
+  font-size: 18px;
   line-height: 1.66;
   color: var(--muted);
-  margin: 30px 0 22px;
+  margin: 26px 0 22px;
+  max-width: 81ch;
 }
 .connect {
   gap: 22px;
@@ -30,70 +31,101 @@
   margin-bottom: 52px;
 }
 .resume section {
-  padding: 42px 0;
+  padding: 38px 0;
   margin: 0;
   border-top: 1px solid var(--line);
   width: 100%;
 }
 .resume h2 {
-  font-size: 31px;
-  margin: 0 0 25px;
-}
-.entry,
-.education {
-  align-items: start;
-  gap: 20px;
-}
-.entry + .entry {
-  margin-top: 32px;
-}
-.entry img,
-.entry i {
-  width: 58px;
-  flex: none;
-}
-.entry i {
-  display: grid;
-  place-items: center;
-  background: var(--soft);
-  border-radius: 16px;
-  aspect-ratio: 1;
-  color: var(--blue);
-  font-size: 22px;
+  font-size: 30px;
+  margin: 0 0 22px;
+  letter-spacing: -0.035em;
 }
 .resume h3 {
   font-size: 20px;
   margin: 0 0 6px;
   letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
 }
-.entry h3 svg {
-  width: 17px;
-  margin-left: 5px;
-  transition: transform 0.2s;
+.resume .catalog {
+  padding-bottom: 0;
 }
-.entry:hover h3 {
-  color: var(--blue);
+.toolrow {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 10px;
+  padding: 22px 0;
+  border-top: 1px solid #e9e9ed;
+  align-items: baseline;
 }
-.entry:hover h3 svg {
-  transform: translate(2px, -2px);
-}
-.entry small {
-  display: block;
-  margin-top: 8px;
-  color: var(--blue);
-  font-size: 14px;
+.toolrow h3 {
+  font:
+    500 13px/1.5 ui-monospace,
+    monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: #63636a;
+  margin: 0;
 }
 .skills {
   display: flex;
-  gap: 8px;
+  gap: 9px;
   flex-wrap: wrap;
 }
 .skills span {
-  background: var(--soft);
-  padding: 7px 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 11px;
+  font-size: 15px;
+  font-weight: 550;
+  border-radius: 11px;
+  border: 1px solid #e9e9ed;
+  box-shadow: 0 2px 3px #00000008;
+  transition: transform 0.24s;
+}
+.skills span:hover {
+  transform: perspective(300px) translateZ(14px) rotateX(8deg);
+}
+.skills img {
+  object-fit: contain;
+}
+.entry {
+  display: block;
+}
+.entry + .entry {
+  margin-top: 26px;
+}
+.entry:hover h3,
+.certs a:hover {
+  color: var(--blue);
+}
+.entry small,
+.certs small {
+  display: block;
+  margin-top: 7px;
+  color: #075da9;
   font-size: 14px;
-  font-weight: 600;
-  border-radius: 12px;
+}
+.certs {
+  align-items: stretch;
+  gap: 12px;
+}
+.certs a {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-weight: 650;
+  background: var(--soft);
+  border-radius: 18px;
+  padding: 22px;
+}
+.certs small {
+  font: 13px monospace;
+}
+.all {
+  margin-top: 25px;
 }
 .cvEnd {
   border-top: 1px solid var(--line);
@@ -104,13 +136,16 @@
 .printOnly {
   display: none;
 }
-@media (max-width: 600px) {
+@media (max-width: 750px) {
   .resume {
     padding-top: 46px;
   }
+  .profile,
+  .certs {
+    flex-direction: column;
+  }
   .profile {
     align-items: start;
-    flex-direction: column;
     gap: 17px;
   }
   .profile p,
@@ -125,20 +160,8 @@
     gap: 17px;
     font-size: 15px;
   }
-  .entry {
-    gap: 10px;
-  }
-  .entry img,
-  .entry i {
-    width: 40px;
-  }
-  .entry i {
-    border-radius: 11px;
-    font-size: 17px;
-  }
   .resume h3 {
     font-size: 18px;
-    overflow-wrap: anywhere;
   }
   .resume h2 {
     font-size: 27px;
@@ -147,10 +170,25 @@
     font-size: 14px;
     gap: 14px;
   }
+  .toolrow {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .toolrow h3 {
+    font-size: 12px;
+  }
+  .skills span {
+    font-size: 14px;
+    padding: 6px 9px;
+  }
+  .skills img {
+    width: 18px;
+    height: 18px;
+  }
 }
 @page {
   size: A4;
-  margin: 15mm 17mm;
+  margin: 14mm 16mm;
 }
 @media print {
   * {
@@ -158,16 +196,14 @@
   }
   body {
     font-size: 10.5pt;
-    line-height: 1.36;
+    line-height: 1.4;
   }
   header,
   .skip,
   .monogram,
   .connect,
-  .entry i,
-  .entry img,
   .cvEnd,
-  .entry svg {
+  .all {
     display: none;
   }
   .resume {
@@ -196,33 +232,71 @@
     padding: 12pt 0;
     break-inside: avoid;
   }
+  .resume .portfolio {
+    break-before: page;
+    padding-top: 0;
+    border: 0;
+  }
+  .portfolio .printOnly {
+    color: var(--muted);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 9pt;
+    margin-bottom: 15pt;
+  }
   .resume h2 {
     margin-bottom: 9pt;
     font-size: 15pt;
     color: #1153a5;
   }
   .resume h3 {
-    font-size: 11.2pt;
+    font-size: 11.5pt;
     margin: 0 0 2pt;
   }
   .entry + .entry {
-    margin-top: 10pt;
+    margin-top: 11pt;
   }
-  .entry small {
-    font-size: 9.3pt;
+  .entry small,
+  .certs small {
+    font-size: 9pt;
     margin-top: 2pt;
     color: #3d4453;
   }
+  .certs {
+    flex-direction: row;
+  }
+  .certs a {
+    padding: 10px;
+  }
+  .toolrow {
+    grid-template-columns: 96pt 1fr;
+    gap: 4pt;
+    padding: 7pt 0;
+  }
+  .toolrow h3 {
+    font-size: 8pt;
+    letter-spacing: 0.035em;
+  }
   .skills {
-    gap: 0;
+    gap: 4pt;
   }
   .skills span {
-    padding: 0;
-    background: none;
-    font-size: 10pt;
+    font-size: 9pt;
+    padding: 3px 6px;
+    gap: 5px;
+    border-radius: 5px;
+    box-shadow: none;
   }
-  .skills span + span:before {
-    content: "·";
-    padding: 0 4pt;
+  .skills img {
+    width: 15px;
+    height: 15px;
   }
+}
+.resume svg {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.12em;
+}
+.resume .entry svg,
+.resume .certs svg {
+  color: var(--blue);
 }

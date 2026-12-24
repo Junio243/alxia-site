@@ -30,18 +30,10 @@ function Sky() {
       height={0.43}
       blend={0.64}
       glow={0.5}
-      dpr={0.7}
+      dpr={0.52}
       intro={false}
       direction="bottom"
     />
-  );
-}
-function Bot({ src }) {
-  const img = <img src={src} width="800" height="750" alt="" />;
-  return useMotionOff() ? (
-    img
-  ) : (
-    <CardContainer className="tilt">{img}</CardContainer>
   );
 }
 function Examples() {
@@ -108,14 +100,17 @@ function Examples() {
           </a>
         </article>
         <div className="stack">
-          {reduced ? preview : <BorderBeam>{preview}</BorderBeam>}
+          {reduced ? (
+            preview
+          ) : (
+            <CardContainer className="tilt">
+              <BorderBeam>{preview}</BorderBeam>
+            </CardContainer>
+          )}
         </div>
       </div>
     </MotionConfig>
   );
 }
 createRoot(document.getElementById("aurora")).render(<Sky />);
-document
-  .querySelectorAll(".bot")
-  .forEach((node) => createRoot(node).render(<Bot src={node.dataset.src} />));
 createRoot(document.getElementById("examples")).render(<Examples />);

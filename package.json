@@ -1,14 +1,15 @@
 {
   "private": true,
   "scripts": {
-    "build": "esbuild src/effects.jsx --format=esm --external:./app.js --bundle --minify --jsx=automatic --outfile=effects.js"
+    "build": "esbuild src/effects.jsx src/stage.js --format=esm --external:./app.js --bundle --jsx=automatic --minify --outdir=."
   },
   "dependencies": {
     "border-beam": "^1.4.1",
     "clsx": "^2.1.1",
     "motion": "^15.0.3",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "three": "^0.180.0"
   },
   "devDependencies": {
     "esbuild": "^0.28.2"
