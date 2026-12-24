@@ -36,34 +36,22 @@
     <link rel="stylesheet" href="effects.css" />
   </head>
   <body>
-    <a class="skip" href="#play">Pular para o playground</a>
+    <a class="skip" href="#main">Ir para o conteúdo</a>
     <header>
       <div class="wrap row">
         <a class="brand" href="./"><img src="mark.svg" alt="" />Alxia</a>
-        <nav>
-          <a href="#play">Playground</a><a href="#uso">Casos de uso</a
-          ><a href="#docs">Desenvolvedores</a><a href="#precos">Preços</a
-          ><a href="#empresa">Empresa</a>
+        <nav id="navigation" aria-label="Navegação principal">
+          <a href="#nubi">Nubi</a><a href="#como">Como funciona</a
+          ><a href="#empresa">Projetos</a><a href="curriculo/">Currículo</a
+          ><a href="#contato">Contato</a>
         </nav>
-        <a class="btn openDemo" href="#play"
-          >Abrir demo
-          <svg
-            aria-hidden="true"
-            class="lucide lucide-arrow-up-right"
-            xmlns="http://www.w3.org/2000/svg"
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M7 7h10v10" />
-            <path d="M7 17 17 7" />
-          </svg> </a
-        ><button id="menu" aria-label="Menu" aria-expanded="false">
+        <a class="btn compact" href="#play">Testar Nubi</a
+        ><button
+          id="menu"
+          aria-label="Menu"
+          aria-controls="navigation"
+          aria-expanded="false"
+        >
           <svg
             aria-hidden="true"
             class="lucide lucide-menu"
@@ -84,62 +72,22 @@
         </button>
       </div>
     </header>
-    <main>
-      <div class="hero">
-        <div id="aurora"></div>
-        <div class="wrap split">
-          <div class="intro">
-            <small class="badge"><i></i> Nubi para desktop</small>
-            <h1>Sua equipe de<br /><em>agentes de IA.</em></h1>
-            <p>
-              Com a Nubi, você delega pesquisa, análise e escrita a agentes que
-              trabalham juntos no seu computador.
-            </p>
-            <div class="row">
-              <a href="#play" class="btn"
-                >Montar equipe
-                <svg
-                  aria-hidden="true"
-                  class="lucide lucide-arrow-right"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M5 12h14" />
-                  <path d="m12 5 7 7-7 7" />
-                </svg> </a
-              ><a href="#demo" class="btn outline">
-                <svg
-                  aria-hidden="true"
-                  class="lucide lucide-circle-play"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"
-                  />
-                  <circle cx="12" cy="12" r="10" />
-                </svg>
-                Ver demonstração</a
-              >
-            </div>
-            <aside>
+    <main id="main">
+      <div class="hero" id="nubi">
+        <div id="aurora" aria-hidden="true"></div>
+        <div class="wrap intro">
+          <h1>Nubi. <em>Sua equipe de IA.</em></h1>
+          <p>
+            Delegue pesquisa, análise e escrita a agentes que trabalham juntos
+            no seu computador.
+          </p>
+          <div class="row actions">
+            <a class="btn" href="#play">Montar minha equipe</a
+            ><a class="more" href="#demo"
+              >Ver demonstração
               <svg
                 aria-hidden="true"
-                class="lucide lucide-check"
+                class="lucide lucide-circle-play"
                 xmlns="http://www.w3.org/2000/svg"
                 width="24"
                 height="24"
@@ -150,90 +98,109 @@
                 stroke-linecap="round"
                 stroke-linejoin="round"
               >
-                <path d="M20 6 9 17l-5-5" />
-              </svg>
-              Sem cadastro
-              <svg
-                aria-hidden="true"
-                class="lucide lucide-check"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M20 6 9 17l-5-5" />
-              </svg>
-              Simulação gratuita
-            </aside>
-          </div>
-          <div class="universe">
-            <div class="ring"></div>
-            <div class="ring r2"></div>
-            <div id="bot"><img src="nubi.svg" alt="Nubi" /></div>
-            <a href="#demo" data-role="0" class="sat search">
-              <svg
-                aria-hidden="true"
-                class="lucide lucide-search"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="m21 21-4.34-4.34" />
-                <circle cx="11" cy="11" r="8" />
-              </svg>
-              Pesquisa</a
-            ><a href="#demo" data-role="1" class="sat chart">
-              <svg
-                aria-hidden="true"
-                class="lucide lucide-chart-no-axes-column"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 21v-6" />
-                <path d="M12 21V3" />
-                <path d="M19 21V9" />
-              </svg>
-              Análise</a
-            ><a href="#demo" data-role="2" class="sat write">
-              <svg
-                aria-hidden="true"
-                class="lucide lucide-pen-line"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M13 21h8" />
                 <path
-                  d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"
+                  d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"
                 />
+                <circle cx="12" cy="12" r="10" />
               </svg>
-              Redação</a
-            >
+            </a>
           </div>
+        </div>
+        <div class="cast">
+          <a
+            class="sat"
+            data-role="0"
+            href="#demo"
+            aria-label="Ver a tarefa de Pesquisa"
+            ><div class="bot" data-src="agent1.webp">
+              <img
+                src="agent1.webp"
+                width="800"
+                height="750"
+                alt=""
+                fetchpriority="high"
+              />
+            </div>
+            <span
+              >Pesquisa
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m9 18 6-6-6-6" />
+              </svg> </span></a
+          ><a
+            class="sat"
+            data-role="1"
+            href="#demo"
+            aria-label="Ver a tarefa de Análise"
+            ><div class="bot" data-src="agent0.webp">
+              <img
+                src="agent0.webp"
+                width="800"
+                height="750"
+                alt=""
+                fetchpriority="high"
+              />
+            </div>
+            <span
+              >Análise
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m9 18 6-6-6-6" />
+              </svg> </span></a
+          ><a
+            class="sat"
+            data-role="2"
+            href="#demo"
+            aria-label="Ver a tarefa de Redação"
+            ><div class="bot" data-src="agent2.webp">
+              <img
+                src="agent2.webp"
+                width="800"
+                height="750"
+                alt=""
+                fetchpriority="high"
+              />
+            </div>
+            <span
+              >Redação
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m9 18 6-6-6-6" />
+              </svg> </span
+          ></a>
         </div>
       </div>
       <div class="wrap demo" id="demo">
@@ -285,7 +252,7 @@
       </div>
       <section id="play">
         <small>Playground da Nubi</small>
-        <h2>Quem faz o quê?</h2>
+        <h2>Monte sua equipe.</h2>
         <p>
           Escolha um exemplo ou descreva seu objetivo. Esta simulação usa
           modelos de tarefa locais. Nenhum agente real será acionado.
@@ -434,7 +401,7 @@
       </section>
       <section id="precos">
         <small>Acesso e preços</small>
-        <h2>Experimente a dinâmica da Nubi</h2>
+        <h2>Acesso à Nubi</h2>
         <div class="cols">
           <article>
             <small>Prévia no navegador</small>
@@ -452,7 +419,7 @@
             Os preços e as condições de acesso ainda não estão publicados. O
             provedor de IA escolhido pode cobrar pelo uso do modelo.<br /><a
               class="btn outline"
-              href="#contato"
+              href="mailto:contact@alxia.tech?subject=Nubi"
               >Consultar disponibilidade</a
             >
           </article>
@@ -543,17 +510,12 @@ Escreva um resumo com as fontes e aguarde minha aprovação.</code></pre>
           Não utilize a ferramenta para fraude ou violação de direitos.
         </details>
       </section>
+
       <section id="empresa">
-        <small>Sobre a Alxia</small>
-        <h2>A empresa por trás da Nubi</h2>
-        <p>
-          A Alxia desenvolve software e inteligência artificial no Brasil. Nosso
-          produto principal é a Nubi, um espaço de trabalho para coordenar
-          agentes de IA no computador.
-        </p>
-        <h3>Outros projetos</h3>
-        <div class="cols">
-          <article>
+        <small>Projetos da Alxia</small>
+        <h2>Além da Nubi.</h2>
+        <div class="cols projects">
+          <a href="https://github.com/Junio243/signflow">
             <svg
               aria-hidden="true"
               class="lucide lucide-pen-tool"
@@ -577,11 +539,30 @@ Escreva um resumo com as fontes e aguarde minha aprovação.</code></pre>
               <circle cx="11" cy="11" r="2" />
             </svg>
             <h3>SignFlow</h3>
-            <a href="https://github.com/Junio243/signflow"
-              >Assinatura de PDFs ↗</a
-            >
-          </article>
-          <article>
+            <p>
+              Assine arquivos PDF com certificado digital e verifique a
+              integridade de cada cópia.
+            </p>
+            <span
+              >Ver no GitHub
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-arrow-up-right"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg> </span
+          ></a>
+          <a href="https://github.com/Junio243/certifica-pro">
             <svg
               aria-hidden="true"
               class="lucide lucide-award"
@@ -601,50 +582,182 @@ Escreva um resumo com as fontes e aguarde minha aprovação.</code></pre>
               <circle cx="12" cy="8" r="6" />
             </svg>
             <h3>CertificaPro</h3>
-            <a href="https://github.com/Junio243/certifica-pro"
-              >Validação de certificados ↗</a
-            >
-          </article>
+            <p>Consulte e valide certificados digitais em um único lugar.</p>
+            <span
+              >Ver no GitHub
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-arrow-up-right"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg> </span
+          ></a>
         </div>
-        <h3 id="contato">Contato</h3>
-        <div class="row links">
-          <a href="mailto:contato@alxia.me">contato@alxia.me</a>
-          <a href="https://github.com/Junio243"
-            >Perfil de Alexandre Júnio Canuto Lopes ↗</a
-          ><a href="https://github.com/Junio243/alxia-site/issues"
-            >Suporte público do site ↗</a
-          ><a href="https://github.com/Junio243/alxia-site/security"
-            >Segurança ↗</a
+        <div class="bio">
+          <a
+            class="monogram"
+            aria-label="Currículo de Alexandre Júnio Canuto Lopes"
+            href="curriculo/"
+            >AJ</a
+          >
+          <div>
+            <small>Por trás da Alxia</small>
+            <h3>Alexandre Júnio Canuto Lopes</h3>
+            <p>
+              Desenvolvedor de software em Brasília. Trabalho com agentes de IA,
+              documentos digitais e projetos de código aberto.
+            </p>
+            <div class="row">
+              <a class="more" href="curriculo/"
+                >Ver currículo
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-chevron-right"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m9 18 6-6-6-6" />
+                </svg> </a
+              ><a
+                class="more"
+                download
+                href="curriculo/alexandre-junio-canuto-lopes.pdf"
+                >Baixar PDF
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-arrow-down-to-line"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 17V3" />
+                  <path d="m6 11 6 6 6-6" />
+                  <path d="M19 21H5" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contato">
+        <small>Contato</small>
+        <h2>Fale com a Alxia.</h2>
+        <div class="contacts">
+          <a href="mailto:contact@alxia.tech">
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-mail"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+            </svg>
+            <b>Contato e parcerias</b><span>contact@alxia.tech</span></a
+          >
+          <a href="mailto:support@alxia.tech">
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-headphones"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"
+              />
+            </svg>
+            <b>Suporte técnico</b><span>support@alxia.tech</span></a
+          >
+          <a href="mailto:contato@alxia.me">
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user-round"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="8" r="5" />
+              <path d="M20 21a8 8 0 0 0-16 0" />
+            </svg>
+            <b>Contato profissional</b><span>contato@alxia.me</span></a
           >
         </div>
-        <p>Evite publicar informações privadas em canais públicos.</p>
       </section>
     </main>
     <footer>
-      <div class="wrap row">
-        <a class="brand" href="./"><img src="mark.svg" alt="" />Alxia</a>
+      <div class="wrap foot">
         <div>
-          Produto<a href="#play">Playground</a><a href="#precos">Preços</a>
+          Produto<a href="#nubi">Nubi</a><a href="#play">Simulador</a
+          ><a href="#uso">Casos de uso</a><a href="#precos">Acesso e preços</a>
         </div>
         <div>
-          Desenvolvedores<a href="#docs">Modelo de tarefa</a
-          ><a href="#dados">Arquitetura</a>
+          Recursos<a href="#docs">Guia de uso</a><a href="#dados">Arquitetura</a
+          ><a href="#seguranca">Segurança</a
+          ><a href="https://github.com/Junio243/alxia-site/issues"
+            >Suporte público</a
+          >
         </div>
         <div>
-          Empresa<a href="#empresa">Equipe e projetos</a
-          ><a href="#contato">Contato</a>
-          <a href="mailto:contato@alxia.me">contato@alxia.me</a>
+          Empresa<a href="#empresa">Projetos</a
+          ><a href="curriculo/">Currículo</a
+          ><a href="https://github.com/Junio243">GitHub</a>
         </div>
         <div>
-          Recursos<a href="#uso">Casos de uso</a
-          ><a href="#como">Como funciona</a>
-        </div>
-        <div>
-          Legal<a href="#termos">Termos</a
-          ><a href="#privacidade">Privacidade</a>
+          Contato<a href="mailto:contact@alxia.tech">contact@alxia.tech</a
+          ><a href="mailto:support@alxia.tech">support@alxia.tech</a
+          ><a href="mailto:contato@alxia.me">contato@alxia.me</a>
         </div>
       </div>
+      <div class="wrap end">
+        <span>© Alxia</span><a href="#termos">Termos</a
+        ><a href="#privacidade">Privacidade</a
+        ><button id="motion" aria-pressed="false">Pausar animações</button>
+      </div>
     </footer>
+    <script type="module" src="menu.js"></script>
     <dialog>
       <h3>Cookies opcionais</h3>
       <p id="cookies"></p>

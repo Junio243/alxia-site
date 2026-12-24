@@ -1,5 +1,5 @@
 import { createRoot } from "react-dom/client";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { useReducedMotion, MotionConfig } from "motion/react";
 import { BorderBeam } from "border-beam";
 import { CardContainer } from "./Card";
@@ -9,13 +9,23 @@ import { TextEffect } from "./TextEffect";
 import Aurora from "./Aurora";
 import { cases } from "./app.js";
 
+function subscribe(handler) {
+  window.addEventListener("motionchange", handler);
+  return () => window.removeEventListener("motionchange", handler);
+}
+function useMotionOff() {
+  const paused = useSyncExternalStore(subscribe, () =>
+    document.documentElement.classList.contains("paused"),
+  );
+  return useReducedMotion() || paused;
+}
 function Sky() {
-  const reduced = useReducedMotion();
+  const reduced = useMotionOff();
   return reduced ? null : (
     <Aurora
       lightMode
-      colorStops={["#4631cf", "#863fff", "#616afa", "#36deff"]}
-      speed={0.29}
+      colorStops={["#279eff", "#4d74ff", "#be83ff", "#ff938b"]}
+      speed={0.22}
       amplitude={0.9}
       height={0.43}
       blend={0.64}
@@ -26,9 +36,9 @@ function Sky() {
     />
   );
 }
-function Bot() {
-  const img = <img src="nubi.svg" alt="Nubi" />;
-  return useReducedMotion() ? (
+function Bot({ src }) {
+  const img = <img src={src} width="800" height="750" alt="" />;
+  return useMotionOff() ? (
     img
   ) : (
     <CardContainer className="tilt">{img}</CardContainer>
@@ -36,25 +46,23 @@ function Bot() {
 }
 function Examples() {
   const [index, setIndex] = useState(0);
-  const reduced = useReducedMotion();
+  const reduced = useMotionOff();
   const item = cases[index];
   const preview = (
     <div className="stackBox">
       <AgentSuggestCardStack
         headerTitle={item[0]}
         headerBadge="IA"
-        badgeColor="#6948fa"
+        badgeColor="#06c"
         logoIcon={<image href="mark.svg" width="16" height="16" />}
-        suggestions={item
-          .slice(3, 5)
-          .map((title, i) => ({
-            id: String(i),
-            title,
-            progress: i ? 40 : 85,
-            status: "success",
-          }))}
+        suggestions={item.slice(3, 5).map((title, i) => ({
+          id: String(i),
+          title,
+          progress: i ? 40 : 85,
+          status: "success",
+        }))}
         commitButtonText="Simulação"
-        successColor="#9776ff"
+        successColor="#3484f9"
       />
     </div>
   );
@@ -107,5 +115,7 @@ function Examples() {
   );
 }
 createRoot(document.getElementById("aurora")).render(<Sky />);
-createRoot(document.getElementById("bot")).render(<Bot />);
+document
+  .querySelectorAll(".bot")
+  .forEach((node) => createRoot(node).render(<Bot src={node.dataset.src} />));
 createRoot(document.getElementById("examples")).render(<Examples />);

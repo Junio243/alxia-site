@@ -64,7 +64,9 @@ function agents(box, item, editable = false) {
     const line = document.createElement(editable ? "label" : "div");
     line.className = "agent";
     line.innerHTML =
-      '<img src="nubi.svg" alt=""><div><b>' +
+      '<img src="agent' +
+      [1, 0, 2][i] +
+      '.webp" alt=""><div><b>' +
       role +
       "</b><br>" +
       item[i + 3] +
@@ -176,11 +178,6 @@ function save(key, value) {
     localStorage.setItem(key, value);
   } catch {}
 }
-$("#menu").onclick = () =>
-  $("#menu").setAttribute("aria-expanded", $("nav").classList.toggle("open"));
-$("nav").onclick = () => {
-  if ($("nav").classList.contains("open")) $("#menu").click();
-};
 function expand() {
   const d = document.getElementById(location.hash.slice(1));
   if (d?.tagName === "DETAILS") d.open = true;
@@ -227,3 +224,16 @@ document.querySelectorAll(".sat").forEach(
     }),
 );
 export { cases };
+const pause = $("#motion");
+function setPaused(value) {
+  document.documentElement.classList.toggle("paused", value);
+  pause.setAttribute("aria-pressed", String(value));
+  pause.textContent = value ? "Retomar animações" : "Pausar animações";
+  window.dispatchEvent(new Event("motionchange"));
+}
+setPaused(read("paused") === "true");
+pause.onclick = () => {
+  const next = !document.documentElement.classList.contains("paused");
+  save("paused", String(next));
+  setPaused(next);
+};

@@ -3,3 +3,5 @@
 - [Simulação de equipes](https://alxia.me/#play)
 - [Como funciona](https://alxia.me/#como)
 - [Privacidade](https://alxia.me/#privacidade)
+- [Currículo de Alexandre Júnio Canuto Lopes](https://alxia.me/curriculo/)
+- [Contato e suporte](https://alxia.me/#contato)
